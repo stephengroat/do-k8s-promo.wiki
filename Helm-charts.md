@@ -24,7 +24,11 @@ helm upgrade --install grafana grafana/grafana --namespace monitoring
 Access Grafana:
 
 ```sh
-kubectl get secret --namespace monitoring grafana -o jsonpath="{.data.admin-password}" | base64 --decode ; echo
+kubectl get secret \
+  --namespace monitoring grafana \
+  -o jsonpath="{.data.admin-password}" | \
+base64 --decode ; echo
+
 export POD_NAME=$(
   kubectl get pods \
     --namespace monitoring \
