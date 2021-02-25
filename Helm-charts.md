@@ -1,5 +1,3 @@
-# Helm charts
-
 ## Prometheus
 
 ```sh
