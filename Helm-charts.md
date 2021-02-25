@@ -39,6 +39,8 @@ export POD_NAME=$(
 kubectl --namespace monitoring port-forward $POD_NAME 3000
 ```
 
+The default username is `admin`, and the password is the one printed from the `kubect get seccret` command.
+
 ## References
 
 <https://github.com/prometheus-community/helm-charts/tree/main/charts/prometheus>
