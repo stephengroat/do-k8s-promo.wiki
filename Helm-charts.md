@@ -21,6 +21,20 @@ helm repo update
 helm upgrade --install grafana grafana/grafana --namespace monitoring
 ```
 
+Access Grafana:
+
+```sh
+kubectl get secret --namespace monitoring grafana -o jsonpath="{.data.admin-password}" | base64 --decode ; echo
+export POD_NAME=$(
+  kubectl get pods \
+    --namespace monitoring \
+    -l "app.kubernetes.io/name=grafana,app.kubernetes.io/instance=grafana" \
+    -o jsonpath="{.items[0].metadata.name}"
+)
+
+kubectl --namespace monitoring port-forward $POD_NAME 3000
+```
+
 ## References
 
 <https://github.com/prometheus-community/helm-charts/tree/main/charts/prometheus>
