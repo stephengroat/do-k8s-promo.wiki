@@ -21,7 +21,7 @@ helm repo update
 helm upgrade --install grafana grafana/grafana --namespace monitoring
 ```
 
-Access Grafana:
+### Access Grafana:
 
 ```sh
 kubectl get secret \
@@ -40,6 +40,11 @@ kubectl --namespace monitoring port-forward $POD_NAME 3000
 ```
 
 The default username is `admin`, and the password is the one printed from the `kubectl get secret` command.
+
+TODO: 
+
+- connect Prometheus datasource (`http://prometheus-server`) 
+- import dashboard (id: `10000`).
 
 ## References
 
