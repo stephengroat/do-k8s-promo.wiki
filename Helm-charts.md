@@ -8,6 +8,14 @@ kubectl create namespace monitoring
 helm upgrade --install prometheus prometheus-community/prometheus --namespace monitoring
 ```
 
+## Grafana
+
+```sh
+helm repo add grafana https://grafana.github.io/helm-charts
+helm repo update
+helm upgrade --install grafana grafana/grafana --namespace monitoring
+```
+
 ## References
 
 <https://github.com/prometheus-community/helm-charts/tree/main/charts/prometheus>
