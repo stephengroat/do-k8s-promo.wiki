@@ -1,10 +1,15 @@
+## Pre-requisites
+
+```sh
+kubectl create namespace monitoring
+```
+
 ## Prometheus
 
 ```sh
 helm repo add prometheus-community https://prometheus-community.github.io/helm-charts
 helm repo add kube-state-metrics https://kubernetes.github.io/kube-state-metrics
 helm repo update
-kubectl create namespace monitoring
 helm upgrade --install prometheus prometheus-community/prometheus --namespace monitoring
 ```
 
