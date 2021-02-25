@@ -39,7 +39,7 @@ export POD_NAME=$(
 kubectl --namespace monitoring port-forward $POD_NAME 3000
 ```
 
-The default username is `admin`, and the password is the one printed from the `kubect get seccret` command.
+The default username is `admin`, and the password is the one printed from the `kubectl get seccret` command.
 
 ## References
 
