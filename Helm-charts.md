@@ -4,6 +4,14 @@
 kubectl create namespace monitoring
 ```
 
+## Metrics Server
+
+(Note: the metrics server below chart is deprecated. Tracking this PR for the new official chart: [metrics server #670](https://github.com/kubernetes-sigs/metrics-server/pull/670)
+
+```sh
+helm upgrade --install metrics-server stable/metrics-server --namespace monitoring
+``` 
+
 ## Prometheus
 
 ```sh
