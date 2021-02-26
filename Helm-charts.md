@@ -10,6 +10,8 @@ kubectl create namespace monitoring
 kubectl apply -f https://github.com/kubernetes-sigs/metrics-server/releases/latest/download/components.yaml
 ```
 
+### Metrics Server helm chart - **do not use**
+
 (Note: the metrics server chart below is deprecated. Tracking this PR for the new official chart: [metrics server #670](https://github.com/kubernetes-sigs/metrics-server/pull/670))
 
 ```sh
