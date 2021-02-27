@@ -62,6 +62,8 @@ TODO:
 
 ## References
 
+<https://github.com/kubernetes-sigs/metrics-server>
+
 <https://github.com/prometheus-community/helm-charts/tree/main/charts/prometheus>
 
 <https://github.com/grafana/helm-charts>
