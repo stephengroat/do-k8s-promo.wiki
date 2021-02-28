@@ -55,6 +55,12 @@ kubectl --namespace monitoring port-forward $POD_NAME 3000
 
 The default username is `admin`, and the password is the one printed from the `kubectl get secret` command.
 
+## shpod
+
+```sh
+kubectl apply -f https://raw.githubusercontent.com/jpetazzo/shpod/main/shpod.yaml
+```
+
 TODO: 
 
 - connect Prometheus datasource (`http://prometheus-server`) 
@@ -67,3 +73,5 @@ TODO:
 <https://github.com/prometheus-community/helm-charts/tree/main/charts/prometheus>
 
 <https://github.com/grafana/helm-charts>
+
+<https://github.com/jpetazzo/shpod>
