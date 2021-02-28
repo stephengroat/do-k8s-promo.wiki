@@ -37,12 +37,18 @@ helm upgrade --install grafana grafana/grafana --namespace monitoring
 
 ### Access Grafana:
 
+Get the generated password:
+
 ```sh
 kubectl get secret \
   --namespace monitoring grafana \
   -o jsonpath="{.data.admin-password}" | \
 base64 --decode ; echo
+```
 
+Access the grafana pod:
+
+```sh
 export POD_NAME=$(
   kubectl get pods \
     --namespace monitoring \
@@ -52,6 +58,13 @@ export POD_NAME=$(
 
 kubectl --namespace monitoring port-forward $POD_NAME 3000
 ```
+
+Or the grafana service:
+
+```sh
+kubectl --namespace monitoring port-forward service/grafana 3000:80
+```
+
 
 The default username is `admin`, and the password is the one printed from the `kubectl get secret` command.
 
