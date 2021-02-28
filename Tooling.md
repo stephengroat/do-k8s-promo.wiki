@@ -59,6 +59,7 @@ The default username is `admin`, and the password is the one printed from the `k
 
 ```sh
 kubectl apply -f https://raw.githubusercontent.com/jpetazzo/shpod/main/shpod.yaml
+kubectl attach --namespace=shpod -ti shpod
 ```
 
 TODO: 
